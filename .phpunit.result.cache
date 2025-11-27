@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"MyWeeklyAllowanceTest::testAccountStartsAtZero":0.002,"MyWeeklyAllowanceTest::testDepositIncreasesBalance":0,"MyWeeklyAllowanceTest::testSpendDecreasesBalance":0,"MyWeeklyAllowanceTest::testCannotSpendMoreThanBalance":0,"MyWeeklyAllowanceTest::testSetWeeklyAllowance":0,"MyWeeklyAllowanceTest::testApplyWeeklyAllowance":0}}
